@@ -1,0 +1,1 @@
+My dotfiles are stored using a bare git repo stored in the `$HOME/.dotfiles` directory. This allows me to track files in the home directory as if they were part of a git repository, without polluting it. Read more about this technique in the [Atlassian tutorial](https://www.atlassian.com/git/tutorials/dotfiles) I got it from.
